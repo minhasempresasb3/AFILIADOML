@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O MELHOR DE BOTICÁRIO</title>
+<style>
+  :root { --fundo:#f3f6f4; --texto:#1c2b24; --suave:#5d6b64; --verde:#1f5a43; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fundo); color: var(--texto);
+    font-family: Georgia, "Times New Roman", serif; padding: 32px 20px;
+  }
+  h1 { text-align: center; font-size: 1.6rem; font-weight: 600; margin: 0 0 28px; }
+  .lista {
+    max-width: 900px; margin: 0 auto; display: grid; gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .produto { text-align: center; }
+  .foto {
+    width: 100%; aspect-ratio: 1 / 1; object-fit: contain;
+    background: #fff; border-radius: 16px; display: block;
+  }
+  h2 { font-size: 1.15rem; font-weight: 600; margin: 16px 0 14px; }
+  .botao {
+    display: block; padding: 14px; border-radius: 12px;
+    background: var(--verde); color: #fff; text-decoration: none;
+    font-family: system-ui, sans-serif; font-weight: 600;
+  }
+  .botao:hover, .botao:focus-visible { background: #174634; }
+  .aviso {
+    max-width: 900px; margin: 32px auto 0; text-align: center;
+    font: 0.75rem system-ui, sans-serif; color: var(--suave);
+  }
+</style>
+</head>
+<body>
+
+<h1>O MELHOR DE BOTICÁRIO</h1>
+
+<div class="lista">
+
+  <!-- ===== PRODUTO 1 =====
+       Para ADICIONAR outro perfume: copie do "PRODUTO 1" até "FIM"
+       e cole logo abaixo, antes do </div> que fecha a lista. -->
+  <article class="produto">
+    <!-- IMAGEM: troque perfume1.jpg pelo seu arquivo ou por um endereço de imagem -->
+    <img class="foto" src="perfume1.jpg" alt="Nome do Perfume 1">
+    <!-- NOME -->
+    <h2>Nome do Perfume 1</h2>
+    <!-- LINK DE AFILIADO: cole no lugar de SEU-LINK-AQUI -->
+    <a class="botao" href="SEU-LINK-AQUI" target="_blank" rel="noopener sponsored">Comprar</a>
+  </article>
+  <!-- ===== FIM ===== -->
+
+  <article class="produto">
+    <img class="foto" src="perfume2.jpg" alt="Nome do Perfume 2">
+    <h2>Nome do Perfume 2</h2>
+    <a class="botao" href="SEU-LINK-AQUI" target="_blank" rel="noopener sponsored">Comprar</a>
+  </article>
+
+  <article class="produto">
+    <img class="foto" src="perfume3.jpg" alt="Nome do Perfume 3">
+    <h2>Nome do Perfume 3</h2>
+    <a class="botao" href="SEU-LINK-AQUI" target="_blank" rel="noopener sponsored">Comprar</a>
+  </article>
+
+</div>
+
+<p class="aviso">Links de afiliado: posso receber uma comissão pelas compras, sem custo extra para você.</p>
+
+</body>
+</html>
